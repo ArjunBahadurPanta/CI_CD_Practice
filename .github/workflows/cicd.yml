@@ -37,6 +37,11 @@ jobs:
 
       - name: Read the file
         run: cat file.txt
-      
+
+      - name: Add new line
+        run: echo Im Arjun >> file.txt
+        
+      - name: Read the file again
+        run: cat file.txt
 
   
