@@ -21,6 +21,7 @@ jobs:
 
 
   LinuxTest:
+    needs: Filehandling
     runs-on: ubuntu-latest
 
     steps:
