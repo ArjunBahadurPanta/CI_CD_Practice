@@ -25,7 +25,6 @@ jobs:
 
     steps:
       - name: Linux Test demo
-        shell: cmd
         run: |
             echo Output From Linux!
             echo This is Ubuntu 
