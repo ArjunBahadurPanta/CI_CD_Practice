@@ -48,3 +48,13 @@ jobs:
         run: |
             echo Output From Linux!
             echo This is Ubuntu 
+
+  AyushNub:
+    needs: ArjunNub
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Linux Test demo
+        run: |
+            echo Output From Linux!
+            echo This is Ubuntu 
