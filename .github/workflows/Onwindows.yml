@@ -39,3 +39,12 @@ jobs:
         run: |
             echo Output From Linux!
             echo This is Ubuntu 
+  ArjunNub:
+    needs: SumanNub
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Linux Test demo
+        run: |
+            echo Output From Linux!
+            echo This is Ubuntu 
