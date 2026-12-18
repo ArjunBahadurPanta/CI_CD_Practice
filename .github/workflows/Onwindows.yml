@@ -18,7 +18,17 @@ jobs:
             echo How are you? >> data.txt
             type data.txt
 
-
+  SumanBotPro:
+    runs-on: windows-latest
+    steps:
+      - name: File Handling Demo 2
+        run: |
+           Write-Output "Hello,World!"
+            Write-Output "data.txt"
+            Set-Content data.txt "Hello"
+            Get-Content data.txt
+            Add-Content data.txt "How are you?"
+            Get-Content data.txt
 
   LinuxTest:
     needs: Filehandling
